@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustración de Pohãrenda: una cápsula verde y coral sobre bloques de colores">
+  <rect width="1200" height="900" fill="#fbf7f0"/>
+  <rect x="540" y="-60" width="560" height="760" rx="72" fill="#1f7a5c"/>
+  <rect x="120" y="520" width="360" height="280" rx="72" fill="#f2b84b"/>
+  <rect x="980" y="420" width="300" height="420" rx="72" fill="#c94f2e"/>
+  <rect x="160" y="120" width="300" height="340" rx="72" fill="#dcefe6"/>
+  <g fill="#fbf7f0" opacity="0.9">
+    <rect x="612" y="40" width="150" height="56" rx="28" transform="rotate(-40 687 68)"/>
+    <rect x="852" y="40" width="150" height="56" rx="28" transform="rotate(-40 927 68)"/>
+    <rect x="612" y="560" width="150" height="56" rx="28" transform="rotate(-40 687 588)"/>
+    <rect x="852" y="560" width="150" height="56" rx="28" transform="rotate(-40 927 588)"/>
+  </g>
+  <g transform="translate(600 450) rotate(-40)">
+    <path d="M0 -110H-200a110 110 0 0 0 0 220H0z" fill="#ffffff"/>
+    <path d="M0 -110H200a110 110 0 0 1 0 220H0z" fill="#ffffff"/>
+    <path d="M0 -92H-200a92 92 0 0 0 0 184H0z" fill="#1f7a5c"/>
+    <path d="M0 -92H200a92 92 0 0 1 0 184H0z" fill="#c94f2e"/>
+  </g>
+  <circle cx="900" cy="200" r="46" fill="#f2b84b" stroke="#ffffff" stroke-width="14"/>
+</svg>
