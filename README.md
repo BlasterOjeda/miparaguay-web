@@ -1,6 +1,6 @@
 # Portal Mi Paraguay
 
-Sitio estático de Mi Paraguay y de los proyectos Ikuaa Lo Mitã, Bacheame y Pirapire Ñongatu.
+Sitio estático de Mi Paraguay y de los proyectos Ikuaa Lo Mitã, Bacheame, Pirapire Ñongatu y Pohãrenda.
 
 ## Archivos principales
 

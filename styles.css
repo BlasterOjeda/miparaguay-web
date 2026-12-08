@@ -297,6 +297,32 @@ img { display: block; max-width: 100%; }
 .projects-pirapire .project-actions .button-primary { background: #193d38; }
 .projects-pirapire .project-actions .button-primary:hover { background: #315f51; }
 
+.projects-pohanrenda {
+  --pohanrenda-verde: #1f7a5c;
+  --pohanrenda-verde-oscuro: #145c45;
+  --pohanrenda-coral: #c94f2e;
+  --pohanrenda-tinta: #1d2b28;
+  background: #fbf7f0;
+}
+.projects-pohanrenda .project-visual img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #fbf7f0;
+  border-radius: 64px 0 0 0;
+}
+.projects-pohanrenda .project-status span { background: var(--pohanrenda-coral); }
+.projects-pohanrenda .eyebrow { color: var(--pohanrenda-coral); }
+.projects-pohanrenda .project-copy h2,
+.projects-pohanrenda .project-facts dt { color: var(--pohanrenda-verde-oscuro); }
+.projects-pohanrenda .project-facts div { border-color: var(--pohanrenda-verde); }
+.projects-pohanrenda .project-note { background: #dcefe6; }
+.projects-pohanrenda .project-note strong,
+.projects-pohanrenda .project-note .project-reference { color: var(--pohanrenda-tinta); }
+.projects-pohanrenda .project-note span { color: #3c4c48; }
+.projects-pohanrenda .text-link { color: var(--pohanrenda-verde); }
+.projects-pohanrenda .project-actions .button-primary { background: var(--pohanrenda-coral); }
+.projects-pohanrenda .project-actions .button-primary:hover { background: #a93f22; }
+
 .numbers { background: var(--sky); }
 .numbers-heading {
   display: grid;
